@@ -1,0 +1,68 @@
+﻿
+@{
+    Layout = null;
+}
+<!DOCTYPE HTML>
+<html>
+<head>
+    <meta charset="utf-8" />
+    <title>@ViewBag.Title</title>
+    <link rel="stylesheet" href="~/web/css/style.css" type="text/css" media="all" />
+    <link href="~/web/css/slider.css" rel="stylesheet" type="text/css" media="all" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+
+    <script src="~/web/js/jquery.min.js"></script>
+    <script src="~/web/js/responsiveslides.min.js"></script>
+</head>
+<body>
+    <div class="header">
+        <div class="wrap">
+            <div class="logo">
+                <a href="/"><img src="~/web/images/logo.png" alt="Logo" /></a>
+            </div>
+            <div class="con-right">
+                <div class="grid1-l-img"><img src="~/web/images/contact.png" alt=""></div>
+                <div class="grid1-l-desc"><p>Whatsapp: +91 00000-55555</p></div>
+                <div class="clear"></div>
+            </div>
+            <div class="clear"></div>
+        </div>
+    </div>
+
+    <div class="header-bottom">
+        <div class="wrap">
+            <ul id="nav">
+                <li><a href="/Default/Index/">AnaSayfa</a></li>
+                <li><a class="hsubs" href="/About/Index/">Hakkımızda</a></li>
+                <li>
+                    <a class="hsubs" href="#">Rehber</a>
+                    <ul class="subs">
+                        <li><a href="#">Oteller</a></li>
+                        <li><a href="#">Restoranlar</a></li>
+                        <li><a href="#">Müzeler</a></li>
+                    </ul>
+                </li>
+                <li><a class="hsubs" href="/Blog/Index/">Blogum</a></li>
+                <li><a href="/Contact/Index/">İletişim</a></li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="content">
+        @RenderBody()
+    </div>
+
+    <div class="footer-bottom">
+        <div class="wrap">
+            <div class="copy">
+                <p>&copy; 2020 Tatil-Seyahat. Tüm Hakları Saklıdır | Design by <a href="http://w3layouts.com">W3Layouts</a></p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Scripts section render -->
+    @RenderSection("scripts", required: false)
+</body>
+</html>
+
+
